@@ -1,1 +1,2 @@
-![](https://github.com/Vee-nimation/AirBnB_clone/blob/master/web_static/images/icon_group.png?raw=true)
+![](https://github.com/Sammykingx
+/AirBnB_clone/blob/master/web_static/images/icon_group.png?raw=true)
